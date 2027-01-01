@@ -2,6 +2,13 @@
 
 Full-stack event and vendor discovery homepage built for the **HarEvent LLP Full Stack Developer Intern** pre-interview task.
 
+## Live Links
+- **Live Demo**: https://harevent-listing.onrender.com
+- **Live Vendors API**: https://harevent-listing.onrender.com/api/vendors
+- **GitHub Repository**: https://github.com/Renukaaapatil/harevent-listing
+
+> Note: Hosted on Render's free tier, so the first request after idle time may take ~30–60 seconds to wake up.
+
 ## Features Implemented
 
 ### 1. Homepage UI
